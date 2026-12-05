@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>by adeline | About Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .about { width: 100%; max-width: 1000px; padding: 1rem 1.25rem; display: flex; flex-direction: column; gap: 3rem; }
+    .glass { background: var(--glass); border: 1px solid var(--glass-edge); border-radius: 36px; box-shadow: 0 24px 56px rgba(181, 84, 110, 0.2); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+    .about-card { display: grid; grid-template-columns: 1fr 1.2fr; overflow: hidden; }
+    .about-card img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; display: block; }
+    .about-text { padding: 2.4rem; display: flex; flex-direction: column; gap: 1rem; justify-content: center; }
+    .about-text .script { font-family: var(--font-script); font-size: 1.8rem; color: var(--rose-deep); line-height: 1; }
+    .about-text h2 { font-family: var(--font-display); font-size: 2.4rem; font-weight: 500; line-height: 1.1; color: var(--ink); }
+    .about-text p { color: var(--ink-soft); }
+    .loves { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1.4rem; }
+    .love { padding: 1.6rem; text-align: center; background: var(--glass); border: 1px solid var(--glass-edge); border-radius: 24px; box-shadow: 0 12px 28px rgba(181, 84, 110, 0.14); }
+    .love .glyph { display: block; font-size: 1.6rem; color: var(--rose); margin-bottom: 0.4rem; }
+    .love h3 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: var(--ink); }
+    .love p { font-size: 0.92rem; color: var(--ink-soft); }
+    .team { padding: 2rem; }
+    .team h2 { font-family: var(--font-display); font-size: 2rem; font-weight: 500; text-align: center; margin-bottom: 1.2rem; }
+    .table-wrap { overflow-x: auto; }
+    .team table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    .team th, .team td { padding: 0.8rem 1rem; text-align: left; border-bottom: 1px dashed #e8a9b8; vertical-align: top; }
+    .team th { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--berry); font-weight: 500; }
+    .team .facts { margin-top: 1.2rem; text-align: center; color: var(--ink-soft); }
+    .promise { text-align: center; max-width: 620px; margin: 0 auto; }
+    .promise p { font-family: var(--font-display); font-style: italic; font-size: 1.6rem; line-height: 1.4; color: var(--ink); margin-bottom: 1.4rem; }
+    .promise .btn-primary { width: auto; padding-inline: 2.2rem; }
+    @media (max-width: 760px) { .about-card { grid-template-columns: 1fr; } .about-card img { min-height: 0; height: 260px; } .about-text { padding: 1.6rem; } .team { padding: 1.2rem; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">by adeline.</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a><a href="dresses.html">Dresses</a><a href="dogs.html">Dog Outfits</a><a href="makeup.html">Makeup</a><a href="jewelry.html">Jewelry</a><a href="about.html" aria-current="page">About</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero--compact">
+      <span class="script">hello, lovely</span>
+      <h1 class="page-title">About Us</h1>
+      <div class="ribbon-divider" aria-hidden="true">&#9825; &#9825; &#9825;</div>
+    </section>
+
+    <div class="about">
+      <article class="about-card glass">
+        <img src="images/about.webp" alt="A pink satin bow surrounded by a ring of pearls">
+        <div class="about-text">
+          <span class="script">our story</span>
+          <h2>Hi, I'm Jlee!</h2>
+          <p>by adeline is named after my dog, Adeline. She is the reason this shop exists.</p>
+          <p>Dachshunds have long bodies and short legs, so finding clothes that fit her was hard. Most outfits were too short along her back or too tight around her chest, and nothing looked as sweet as I had pictured it.</p>
+          <p>So I decided to make a dress myself, and then one for me that matched it, so the owner and the pet could wear the same look. Today by adeline is my little coquette corner, with dresses, matching outfits for pets, makeup and jewelry to finish the look.</p>
+        </div>
+      </article>
+
+      <section>
+        <header class="section-heading">
+          <span class="script">things i adore</span>
+          <p class="title">What Coquette Means to Me</p>
+        </header>
+        <div class="loves">
+          <article class="love"><span class="glyph" aria-hidden="true">&#10087;</span><h3>Bows</h3><p>On sleeves, waists, necklaces and hair. If it can wear a bow, it should.</p></article>
+          <article class="love"><span class="glyph" aria-hidden="true">&#9825;</span><h3>Soft Colors</h3><p>Blush, cream and rose. A palette that feels like a pastry shop window.</p></article>
+          <article class="love"><span class="glyph" aria-hidden="true">&#10047;</span><h3>Pearls and Lace</h3><p>Small, shiny details that make an ordinary outfit feel special.</p></article>
+        </div>
+      </section>
+
+      <aside class="team glass" aria-label="Project team">
+        <h2>Meet the Team</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Member</th><th>Name</th><th>Role</th><th>Categories</th></tr></thead>
+            <tbody>
+              <tr><td>Member 1 (Leader)</td><td>Suarez, Jlee Rhyanne B.</td><td>Designer, developer and product curator</td><td>Dresses, Dog Outfits, Makeup, Jewelry</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="facts">Store niche: coquette fashion and beauty &middot; 4 categories &middot; 40 products</p>
+      </aside>
+
+      <div class="promise">
+        <p>"Dress like the main character of your own soft little story."</p>
+        <a class="btn-primary" href="index.html" style="background-color: #e58fa5; color: #ffffff;">Start shopping</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html">by adeline</a>
+    <p>Made with ribbons, pearls and a little bit of love &#9825;</p>
+    <p class="foot-links"><a href="dresses.html">Dresses</a> <a href="dogs.html">Dog Outfits</a> <a href="makeup.html">Makeup</a> <a href="jewelry.html">Jewelry</a> <a href="about.html">About</a> <a href="contact.html">Contact</a></p>
+  </footer>
+</body>
+</html>

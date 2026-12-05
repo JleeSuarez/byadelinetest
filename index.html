@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>by adeline | Coquette Dresses, Makeup and Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .hero { background: radial-gradient(ellipse at top, rgba(255, 255, 255, 0.7), transparent 70%); }
+
+    .trending { width: 100%; max-width: 1000px; padding: 1rem 1.25rem; }
+    .t-radio { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+    .slides { display: grid; }
+    .slide {
+      grid-area: 1 / 1;
+      opacity: 0; visibility: hidden;
+      animation: cycle 40s infinite both;
+    }
+    .slide:nth-child(1) { animation-delay: 0s; }
+    .slide:nth-child(2) { animation-delay: 5s; }
+    .slide:nth-child(3) { animation-delay: 10s; }
+    .slide:nth-child(4) { animation-delay: 15s; }
+    .slide:nth-child(5) { animation-delay: 20s; }
+    .slide:nth-child(6) { animation-delay: 25s; }
+    .slide:nth-child(7) { animation-delay: 30s; }
+    .slide:nth-child(8) { animation-delay: 35s; }
+    @keyframes cycle {
+      0% { opacity: 0; visibility: hidden; }
+      1.5% { opacity: 1; visibility: visible; }
+      12.5% { opacity: 1; visibility: visible; }
+      14.0% { opacity: 0; visibility: hidden; }
+      100% { opacity: 0; visibility: hidden; }
+    }
+    .trending:hover .slide { animation-play-state: paused; }
+    .trending:has(.t-radio:checked) .slide { animation: none; opacity: 0; visibility: hidden; }
+    .trending:has(#t1:checked) .slide:nth-child(1) { opacity: 1; visibility: visible; }
+    .trending:has(#t2:checked) .slide:nth-child(2) { opacity: 1; visibility: visible; }
+    .trending:has(#t3:checked) .slide:nth-child(3) { opacity: 1; visibility: visible; }
+    .trending:has(#t4:checked) .slide:nth-child(4) { opacity: 1; visibility: visible; }
+    .trending:has(#t5:checked) .slide:nth-child(5) { opacity: 1; visibility: visible; }
+    .trending:has(#t6:checked) .slide:nth-child(6) { opacity: 1; visibility: visible; }
+    .trending:has(#t7:checked) .slide:nth-child(7) { opacity: 1; visibility: visible; }
+    .trending:has(#t8:checked) .slide:nth-child(8) { opacity: 1; visibility: visible; }
+    @media (prefers-reduced-motion: reduce) {
+      .slide { animation: none; }
+      .slide:nth-child(1) { opacity: 1; visibility: visible; }
+    }
+
+    .trending-stage {
+      display: grid; grid-template-columns: 1.1fr 1fr; overflow: hidden; min-height: 430px;
+      background: var(--glass); border: 1px solid var(--glass-edge); border-radius: 36px;
+      box-shadow: 0 24px 56px rgba(181, 84, 110, 0.22);
+      -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    }
+    .trending-image { width: 100%; height: 100%; min-height: 280px; object-fit: cover; display: block; }
+    .trending-info { display: flex; flex-direction: column; justify-content: center; gap: 0.8rem; padding: 2.2rem 2.4rem; min-width: 0; }
+    .trending-cat { font-family: var(--font-script); font-size: 1.7rem; color: var(--rose-deep); line-height: 1; }
+    .trending-info .product-title { font-size: 2.3rem; }
+    .trending-info .price-tag { font-size: 2.4rem; }
+    .trending-controls { display: flex; align-items: center; justify-content: center; gap: 1.2rem; margin-top: 1.4rem; }
+    .arrow { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #e8a9b8; background: rgba(255, 255, 255, 0.7); color: var(--berry); font-size: 1.3rem; cursor: pointer; transition: background 0.3s ease, transform 0.3s ease; }
+    .arrow:hover { background: #ffe4ea; transform: scale(1.06); }
+    .t-radio:focus-visible ~ .slides { outline: 3px solid #f2a1b5; outline-offset: 6px; border-radius: 36px; }
+    .dots { display: flex; gap: 0.6rem; align-items: center; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--rose); cursor: pointer; transition: all 0.3s ease; }
+    .dot.is-on { width: 28px; border-radius: 999px; background: var(--rose); }
+
+    .promo { width: calc(100% - 2.5rem); max-width: 1000px; margin: 2.5rem 0 0; padding: 1.4rem 1.6rem; border-radius: 28px; text-align: center; }
+    .promo strong { font-family: var(--font-display); font-size: 1.6rem; font-weight: 600; }
+
+    @media (max-width: 760px) {
+      .trending-stage { grid-template-columns: 1fr; }
+      .trending-image { height: 260px; }
+      .trending-info { padding: 1.5rem; }
+      .trending-info .product-title { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">by adeline.</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a><a href="dresses.html">Dresses</a><a href="dogs.html">Dog Outfits</a><a href="makeup.html">Makeup</a><a href="jewelry.html">Jewelry</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-kicker">The Coquette Edit</p>
+      <h1>Dressed in <em>bows</em> &amp; pearls</h1>
+      <p>Romantic dresses, matching pup outfits, rosy makeup and delicate jewelry for the softest, prettiest version of every day.</p>
+      <a class="btn-primary" href="#trending" style="background-color: #e58fa5; color: #ffffff;">See what's trending</a>
+      <div class="ribbon-divider" aria-hidden="true">&#9825; &#9825; &#9825;</div>
+    </section>
+
+    <section class="trending" id="trending" aria-label="Trending now">
+      <header class="section-heading">
+        <span class="script">trending now</span>
+        <p class="title">Hot New Bombshells</p>
+      </header>
+      <div class="trending-wrap">
+        <input class="t-radio" type="radio" name="trend" id="t1" aria-label="Show product 1"><input class="t-radio" type="radio" name="trend" id="t2" aria-label="Show product 2"><input class="t-radio" type="radio" name="trend" id="t3" aria-label="Show product 3"><input class="t-radio" type="radio" name="trend" id="t4" aria-label="Show product 4"><input class="t-radio" type="radio" name="trend" id="t5" aria-label="Show product 5"><input class="t-radio" type="radio" name="trend" id="t6" aria-label="Show product 6"><input class="t-radio" type="radio" name="trend" id="t7" aria-label="Show product 7"><input class="t-radio" type="radio" name="trend" id="t8" aria-label="Show product 8">
+        <div class="slides">
+        <article class="slide">
+          <div class="trending-stage">
+            <img class="trending-image" src="images/dress2.svg" alt="Cerise Tiered Mini">
+            <div class="trending-info">
+              <span class="trending-cat">Dresses</span>
+              <span class="badge" style="background-color: #fff3d6; color: #8a6420;">Limited Edition</span>
+              <h3 class="product-title">Cerise Tiered Mini</h3>
+              <p class="product-subtitle">Blush tulle layers trimmed with white ruffles. Lined, light and made to swish.</p>
+              <p class="price-tag">
+              ₱4,300
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱5,700</span>
+              <span class="save">Save 25%</span>
+            </p>
+              <a class="btn-primary" href="dresses.html#dress2" style="background-color: #c76680; color: #ffffff;">View Details</a>
+            </div>
+          </div>
+          <div class="trending-controls">
+            <label class="arrow" for="t8" aria-label="Previous product">&#8249;</label>
+            <div class="dots"><label class="dot is-on" for="t1" aria-label="Show product 1"></label><label class="dot" for="t2" aria-label="Show product 2"></label><label class="dot" for="t3" aria-label="Show product 3"></label><label class="dot" for="t4" aria-label="Show product 4"></label><label class="dot" for="t5" aria-label="Show product 5"></label><label class="dot" for="t6" aria-label="Show product 6"></label><label class="dot" for="t7" aria-label="Show product 7"></label><label class="dot" for="t8" aria-label="Show product 8"></label></div>
+            <label class="arrow" for="t2" aria-label="Next product">&#8250;</label>
+          </div>
+        </article>
+        <article class="slide">
+          <div class="trending-stage">
+            <img class="trending-image" src="images/makeup1.svg" alt="Petal Blush and Lip Duo">
+            <div class="trending-info">
+              <span class="trending-cat">Makeup</span>
+              <span class="badge" style="background-color: #fde2e9; color: #a63d5a;">Bestseller</span>
+              <h3 class="product-title">Petal Blush and Lip Duo</h3>
+              <p class="product-subtitle">A cream blush and a satin rose lipstick that give a soft, just-kissed flush.</p>
+              <p class="price-tag">
+              ₱1,400
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱1,850</span>
+              <span class="save">Save 24%</span>
+            </p>
+              <a class="btn-primary" href="makeup.html#makeup1" style="background-color: #e58fa5; color: #ffffff;">View Details</a>
+            </div>
+          </div>
+          <div class="trending-controls">
+            <label class="arrow" for="t1" aria-label="Previous product">&#8249;</label>
+            <div class="dots"><label class="dot" for="t1" aria-label="Show product 1"></label><label class="dot is-on" for="t2" aria-label="Show product 2"></label><label class="dot" for="t3" aria-label="Show product 3"></label><label class="dot" for="t4" aria-label="Show product 4"></label><label class="dot" for="t5" aria-label="Show product 5"></label><label class="dot" for="t6" aria-label="Show product 6"></label><label class="dot" for="t7" aria-label="Show product 7"></label><label class="dot" for="t8" aria-label="Show product 8"></label></div>
+            <label class="arrow" for="t3" aria-label="Next product">&#8250;</label>
+          </div>
+        </article>
+        <article class="slide">
+          <div class="trending-stage">
+            <img class="trending-image" src="images/dog1.svg" alt="Rosalie Pup Babydoll">
+            <div class="trending-info">
+              <span class="trending-cat">Dog Outfits</span>
+              <span class="badge" style="background-color: #ffe4ea; color: #b5546e;">Matches Rosalie</span>
+              <h3 class="product-title">Rosalie Pup Babydoll</h3>
+              <p class="product-subtitle">The mini of our Rosalie dress: cream cotton, scalloped hem and a pink satin bow. Sizes XS to L.</p>
+              <p class="price-tag">
+              ₱1,850
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱2,450</span>
+              <span class="save">Save 24%</span>
+            </p>
+              <a class="btn-primary" href="dogs.html#dog1" style="background-color: #d9658a; color: #ffffff;">View Details</a>
+            </div>
+          </div>
+          <div class="trending-controls">
+            <label class="arrow" for="t2" aria-label="Previous product">&#8249;</label>
+            <div class="dots"><label class="dot" for="t1" aria-label="Show product 1"></label><label class="dot" for="t2" aria-label="Show product 2"></label><label class="dot is-on" for="t3" aria-label="Show product 3"></label><label class="dot" for="t4" aria-label="Show product 4"></label><label class="dot" for="t5" aria-label="Show product 5"></label><label class="dot" for="t6" aria-label="Show product 6"></label><label class="dot" for="t7" aria-label="Show product 7"></label><label class="dot" for="t8" aria-label="Show product 8"></label></div>
+            <label class="arrow" for="t4" aria-label="Next product">&#8250;</label>
+          </div>
+        </article>
+        <article class="slide">
+          <div class="trending-stage">
+            <img class="trending-image" src="images/jewelry2.svg" alt="Heart Locket and Earring Set">
+            <div class="trending-info">
+              <span class="trending-cat">Jewelry</span>
+              <span class="badge" style="background-color: #ffe4ea; color: #b5546e;">New Release</span>
+              <h3 class="product-title">Heart Locket and Earring Set</h3>
+              <p class="product-subtitle">A gold-plated heart locket with matching bow and pearl drop earrings.</p>
+              <p class="price-tag">
+              ₱3,350
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱4,600</span>
+              <span class="save">Save 27%</span>
+            </p>
+              <a class="btn-primary" href="jewelry.html#jewelry2" style="background-color: #c9a46c; color: #ffffff;">View Details</a>
+            </div>
+          </div>
+          <div class="trending-controls">
+            <label class="arrow" for="t3" aria-label="Previous product">&#8249;</label>
+            <div class="dots"><label class="dot" for="t1" aria-label="Show product 1"></label><label class="dot" for="t2" aria-label="Show product 2"></label><label class="dot" for="t3" aria-label="Show product 3"></label><label class="dot is-on" for="t4" aria-label="Show product 4"></label><label class="dot" for="t5" aria-label="Show product 5"></label><label class="dot" for="t6" aria-label="Show product 6"></label><label class="dot" for="t7" aria-label="Show product 7"></label><label class="dot" for="t8" aria-label="Show product 8"></label></div>
+            <label class="arrow" for="t5" aria-label="Next product">&#8250;</label>
+          </div>
+        </article>
+        <article class="slide">
+          <div class="trending-stage">
+            <img class="trending-image" src="images/dress6.svg" alt="Satin Corset Mini">
+            <div class="trending-info">
+              <span class="trending-cat">Dresses</span>
+              <span class="badge" style="background-color: #fff3d6; color: #8a6420;">Limited Edition</span>
+              <h3 class="product-title">Satin Corset Mini</h3>
+              <p class="product-subtitle">Rose satin with a lace-up bodice and a flared mini skirt.</p>
+              <p class="price-tag">
+              ₱3,800
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱4,950</span>
+              <span class="save">Save 23%</span>
+            </p>
+              <a class="btn-primary" href="dresses.html#dress6" style="background-color: #c76680; color: #ffffff;">View Details</a>
+            </div>
+          </div>
+          <div class="trending-controls">
+            <label class="arrow" for="t4" aria-label="Previous product">&#8249;</label>
+            <div class="dots"><label class="dot" for="t1" aria-label="Show product 1"></label><label class="dot" for="t2" aria-label="Show product 2"></label><label class="dot" for="t3" aria-label="Show product 3"></label><label class="dot" for="t4" aria-label="Show product 4"></label><label class="dot is-on" for="t5" aria-label="Show product 5"></label><label class="dot" for="t6" aria-label="Show product 6"></label><label class="dot" for="t7" aria-label="Show product 7"></label><label class="dot" for="t8" aria-label="Show product 8"></label></div>
+            <label class="arrow" for="t6" aria-label="Next product">&#8250;</label>
+          </div>
+        </article>
+        <article class="slide">
+          <div class="trending-stage">
+            <img class="trending-image" src="images/makeup5.svg" alt="Rosewater Perfume">
+            <div class="trending-info">
+              <span class="trending-cat">Makeup</span>
+              <span class="badge" style="background-color: #fff3d6; color: #8a6420;">Limited Edition</span>
+              <h3 class="product-title">Rosewater Perfume</h3>
+              <p class="product-subtitle">A light rose and peony eau de parfum in a pink glass bottle with a bow, 30 ml.</p>
+              <p class="price-tag">
+              ₱1,850
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱2,450</span>
+              <span class="save">Save 24%</span>
+            </p>
+              <a class="btn-primary" href="makeup.html#makeup5" style="background-color: #e58fa5; color: #ffffff;">View Details</a>
+            </div>
+          </div>
+          <div class="trending-controls">
+            <label class="arrow" for="t5" aria-label="Previous product">&#8249;</label>
+            <div class="dots"><label class="dot" for="t1" aria-label="Show product 1"></label><label class="dot" for="t2" aria-label="Show product 2"></label><label class="dot" for="t3" aria-label="Show product 3"></label><label class="dot" for="t4" aria-label="Show product 4"></label><label class="dot" for="t5" aria-label="Show product 5"></label><label class="dot is-on" for="t6" aria-label="Show product 6"></label><label class="dot" for="t7" aria-label="Show product 7"></label><label class="dot" for="t8" aria-label="Show product 8"></label></div>
+            <label class="arrow" for="t7" aria-label="Next product">&#8250;</label>
+          </div>
+        </article>
+        <article class="slide">
+          <div class="trending-stage">
+            <img class="trending-image" src="images/dog4.svg" alt="Gingham Pup Picnic Dress">
+            <div class="trending-info">
+              <span class="trending-cat">Dog Outfits</span>
+              <span class="badge" style="background-color: #ffe4ea; color: #b5546e;">Matches Gingham</span>
+              <h3 class="product-title">Gingham Pup Picnic Dress</h3>
+              <p class="product-subtitle">Pink gingham with a ruffled hem, made to match the Gingham Picnic Dress. Sizes XS to L.</p>
+              <p class="price-tag">
+              ₱1,750
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱2,300</span>
+              <span class="save">Save 24%</span>
+            </p>
+              <a class="btn-primary" href="dogs.html#dog4" style="background-color: #c76680; color: #ffffff;">View Details</a>
+            </div>
+          </div>
+          <div class="trending-controls">
+            <label class="arrow" for="t6" aria-label="Previous product">&#8249;</label>
+            <div class="dots"><label class="dot" for="t1" aria-label="Show product 1"></label><label class="dot" for="t2" aria-label="Show product 2"></label><label class="dot" for="t3" aria-label="Show product 3"></label><label class="dot" for="t4" aria-label="Show product 4"></label><label class="dot" for="t5" aria-label="Show product 5"></label><label class="dot" for="t6" aria-label="Show product 6"></label><label class="dot is-on" for="t7" aria-label="Show product 7"></label><label class="dot" for="t8" aria-label="Show product 8"></label></div>
+            <label class="arrow" for="t8" aria-label="Next product">&#8250;</label>
+          </div>
+        </article>
+        <article class="slide">
+          <div class="trending-stage">
+            <img class="trending-image" src="images/jewelry6.svg" alt="Pearl Ribbon Choker">
+            <div class="trending-info">
+              <span class="trending-cat">Jewelry</span>
+              <span class="badge" style="background-color: #fde2e9; color: #a63d5a;">Bestseller</span>
+              <h3 class="product-title">Pearl Ribbon Choker</h3>
+              <p class="product-subtitle">A satin ribbon strung with pearls and finished with a bow.</p>
+              <p class="price-tag">
+              ₱1,150
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱1,500</span>
+              <span class="save">Save 23%</span>
+            </p>
+              <a class="btn-primary" href="jewelry.html#jewelry6" style="background-color: #c9a46c; color: #ffffff;">View Details</a>
+            </div>
+          </div>
+          <div class="trending-controls">
+            <label class="arrow" for="t7" aria-label="Previous product">&#8249;</label>
+            <div class="dots"><label class="dot" for="t1" aria-label="Show product 1"></label><label class="dot" for="t2" aria-label="Show product 2"></label><label class="dot" for="t3" aria-label="Show product 3"></label><label class="dot" for="t4" aria-label="Show product 4"></label><label class="dot" for="t5" aria-label="Show product 5"></label><label class="dot" for="t6" aria-label="Show product 6"></label><label class="dot" for="t7" aria-label="Show product 7"></label><label class="dot is-on" for="t8" aria-label="Show product 8"></label></div>
+            <label class="arrow" for="t1" aria-label="Next product">&#8250;</label>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <aside class="promo" style="background: linear-gradient(90deg, #ffe4ea, #fff3d6); color: #8a3a52; border: 1px solid #fff;">
+      <strong>Bow Week: up to 27% off</strong>
+      <p>Every piece on this site is already marked down. Add what you love to your bag on any category page.</p>
+    </aside>
+
+    <section class="collection" style="padding-top: 3rem;">
+      <header class="section-heading">
+        <span class="script">wander through</span>
+        <p class="title">Shop by Category</p>
+      </header>
+      <div class="tiles">
+        <a class="tile" href="dresses.html"><img src="images/dress1.svg" alt=""><div><span class="script">for twirling</span><span class="title">Dresses</span></div></a>
+        <a class="tile" href="dogs.html"><img src="images/dog1.svg" alt=""><div><span class="script">for twinning</span><span class="title">Dog Outfits</span></div></a>
+        <a class="tile" href="makeup.html"><img src="images/makeup1.svg" alt=""><div><span class="script">for blushing</span><span class="title">Makeup</span></div></a>
+        <a class="tile" href="jewelry.html"><img src="images/jewelry1.svg" alt=""><div><span class="script">for adorning</span><span class="title">Jewelry</span></div></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html">by adeline</a>
+    <p>Made with ribbons, pearls and a little bit of love &#9825;</p>
+    <p class="foot-links"><a href="dresses.html">Dresses</a> <a href="dogs.html">Dog Outfits</a> <a href="makeup.html">Makeup</a> <a href="jewelry.html">Jewelry</a> <a href="about.html">About</a> <a href="contact.html">Contact</a></p>
+  </footer>
+</body>
+</html>

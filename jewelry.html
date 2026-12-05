@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>by adeline | Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .hero--compact {
+      max-width: 820px;
+      margin: 0.5rem 1.25rem 0;
+      padding: 2.2rem 1.5rem 1.8rem;
+      border-radius: 36px;
+      background: linear-gradient(135deg, #fffaf5, #f2dde3);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 18px 40px rgba(181, 84, 110, 0.14);
+    }
+    body:has(#jewelry1-1:checked) .row-jewelry1-1 { display: grid; }
+    body:has(#jewelry1-2:checked) .row-jewelry1-2 { display: grid; }
+    body:has(#jewelry1-3:checked) .row-jewelry1-3 { display: grid; }
+    body:has(#jewelry2-1:checked) .row-jewelry2-1 { display: grid; }
+    body:has(#jewelry2-2:checked) .row-jewelry2-2 { display: grid; }
+    body:has(#jewelry2-3:checked) .row-jewelry2-3 { display: grid; }
+    body:has(#jewelry3-1:checked) .row-jewelry3-1 { display: grid; }
+    body:has(#jewelry3-2:checked) .row-jewelry3-2 { display: grid; }
+    body:has(#jewelry3-3:checked) .row-jewelry3-3 { display: grid; }
+    body:has(#jewelry4-1:checked) .row-jewelry4-1 { display: grid; }
+    body:has(#jewelry4-2:checked) .row-jewelry4-2 { display: grid; }
+    body:has(#jewelry4-3:checked) .row-jewelry4-3 { display: grid; }
+    body:has(#jewelry5-1:checked) .row-jewelry5-1 { display: grid; }
+    body:has(#jewelry5-2:checked) .row-jewelry5-2 { display: grid; }
+    body:has(#jewelry5-3:checked) .row-jewelry5-3 { display: grid; }
+    body:has(#jewelry6-1:checked) .row-jewelry6-1 { display: grid; }
+    body:has(#jewelry6-2:checked) .row-jewelry6-2 { display: grid; }
+    body:has(#jewelry6-3:checked) .row-jewelry6-3 { display: grid; }
+    body:has(#jewelry7-1:checked) .row-jewelry7-1 { display: grid; }
+    body:has(#jewelry7-2:checked) .row-jewelry7-2 { display: grid; }
+    body:has(#jewelry7-3:checked) .row-jewelry7-3 { display: grid; }
+    body:has(#jewelry8-1:checked) .row-jewelry8-1 { display: grid; }
+    body:has(#jewelry8-2:checked) .row-jewelry8-2 { display: grid; }
+    body:has(#jewelry8-3:checked) .row-jewelry8-3 { display: grid; }
+    body:has(#jewelry9-1:checked) .row-jewelry9-1 { display: grid; }
+    body:has(#jewelry9-2:checked) .row-jewelry9-2 { display: grid; }
+    body:has(#jewelry9-3:checked) .row-jewelry9-3 { display: grid; }
+    body:has(#jewelry10-1:checked) .row-jewelry10-1 { display: grid; }
+    body:has(#jewelry10-2:checked) .row-jewelry10-2 { display: grid; }
+    body:has(#jewelry10-3:checked) .row-jewelry10-3 { display: grid; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">by adeline.</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a><a href="dresses.html">Dresses</a><a href="dogs.html">Dog Outfits</a><a href="makeup.html">Makeup</a><a href="jewelry.html" aria-current="page">Jewelry</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero--compact">
+      <span class="script">for adorning</span>
+      <h1 class="page-title">Coquette Jewelry</h1>
+      <p>Pearls, tiny hearts and satin bows to finish every outfit.</p>
+      <div class="ribbon-divider" aria-hidden="true">&#9825; &#9825; &#9825;</div>
+    </section>
+
+    <form class="collection" id="shop" action="#" aria-label="Jewelry products">
+      <div class="card-row">
+        <article class="product-card product-card--feature" id="jewelry1">
+          <img class="product-image" src="images/jewelry1.svg" alt="Pearl Bow Necklace" loading="lazy">
+          <div class="card-body">
+            <span class="badge" style="background-color: #fff3d6; color: #8a6420;">Limited Edition</span>
+            <h2 class="product-title">Pearl Bow Necklace</h2>
+            <p class="product-subtitle">Freshwater-look pearls with a satin bow and gold heart charm. Hand-strung.</p>
+            <p class="price-tag">
+              ₱2,450
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱3,250</span>
+              <span class="save">Save 25%</span>
+            </p>
+            <div class="buy">
+              <input class="qty-radio" type="radio" name="qty-jewelry1" id="jewelry1-0" value="0" checked aria-label="0 in bag"><input class="qty-radio" type="radio" name="qty-jewelry1" id="jewelry1-1" value="1" aria-label="1 in bag"><input class="qty-radio" type="radio" name="qty-jewelry1" id="jewelry1-2" value="2" aria-label="2 in bag"><input class="qty-radio" type="radio" name="qty-jewelry1" id="jewelry1-3" value="3" aria-label="3 in bag">
+              <div class="pane pane-0"><label class="btn-primary" for="jewelry1-1" style="background-color: #d9658a; color: #ffffff;">Add to Cart</label></div><div class="pane pane-1"><label class="step" for="jewelry1-0" aria-label="Remove one">&minus;</label><span class="qty-num">1 in bag</span><label class="step" for="jewelry1-2" aria-label="Add one">+</label></div><div class="pane pane-2"><label class="step" for="jewelry1-1" aria-label="Remove one">&minus;</label><span class="qty-num">2 in bag</span><label class="step" for="jewelry1-3" aria-label="Add one">+</label></div><div class="pane pane-3"><label class="step" for="jewelry1-2" aria-label="Remove one">&minus;</label><span class="qty-num">3 in bag</span><span class="step is-off" aria-hidden="true">+</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="jewelry2">
+          <img class="product-image" src="images/jewelry2.svg" alt="Heart Locket and Earring Set" loading="lazy">
+          <div class="card-body">
+            <span class="badge" style="background-color: #ffe4ea; color: #b5546e;">New Release</span>
+            <h2 class="product-title">Heart Locket and Earring Set</h2>
+            <p class="product-subtitle">A gold-plated heart locket with matching bow and pearl drop earrings.</p>
+            <p class="price-tag">
+              ₱3,350
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱4,600</span>
+              <span class="save">Save 27%</span>
+            </p>
+            <div class="buy">
+              <input class="qty-radio" type="radio" name="qty-jewelry2" id="jewelry2-0" value="0" checked aria-label="0 in bag"><input class="qty-radio" type="radio" name="qty-jewelry2" id="jewelry2-1" value="1" aria-label="1 in bag"><input class="qty-radio" type="radio" name="qty-jewelry2" id="jewelry2-2" value="2" aria-label="2 in bag"><input class="qty-radio" type="radio" name="qty-jewelry2" id="jewelry2-3" value="3" aria-label="3 in bag">
+              <div class="pane pane-0"><label class="btn-primary" for="jewelry2-1" style="background-color: #c9a46c; color: #ffffff;">Add to Cart</label></div><div class="pane pane-1"><label class="step" for="jewelry2-0" aria-label="Remove one">&minus;</label><span class="qty-num">1 in bag</span><label class="step" for="jewelry2-2" aria-label="Add one">+</label></div><div class="pane pane-2"><label class="step" for="jewelry2-1" aria-label="Remove one">&minus;</label><span class="qty-num">2 in bag</span><label class="step" for="jewelry2-3" aria-label="Add one">+</label></div><div class="pane pane-3"><label class="step" for="jewelry2-2" aria-label="Remove one">&minus;</label><span class="qty-num">3 in bag</span><span class="step is-off" aria-hidden="true">+</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="jewelry3">
+          <img class="product-image" src="images/jewelry3.svg" alt="Bow Stud Earrings" loading="lazy">
+          <div class="card-body">
+            <span class="badge" style="background-color: #fde2e9; color: #a63d5a;">Bestseller</span>
+            <h2 class="product-title">Bow Stud Earrings</h2>
+            <p class="product-subtitle">Tiny satin bow studs with a pearl drop and hypoallergenic posts.</p>
+            <p class="price-tag">
+              ₱750
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱980</span>
+              <span class="save">Save 23%</span>
+            </p>
+            <div class="buy">
+              <input class="qty-radio" type="radio" name="qty-jewelry3" id="jewelry3-0" value="0" checked aria-label="0 in bag"><input class="qty-radio" type="radio" name="qty-jewelry3" id="jewelry3-1" value="1" aria-label="1 in bag"><input class="qty-radio" type="radio" name="qty-jewelry3" id="jewelry3-2" value="2" aria-label="2 in bag"><input class="qty-radio" type="radio" name="qty-jewelry3" id="jewelry3-3" value="3" aria-label="3 in bag">
+              <div class="pane pane-0"><label class="btn-primary" for="jewelry3-1" style="background-color: #e58fa5; color: #ffffff;">Add to Cart</label></div><div class="pane pane-1"><label class="step" for="jewelry3-0" aria-label="Remove one">&minus;</label><span class="qty-num">1 in bag</span><label class="step" for="jewelry3-2" aria-label="Add one">+</label></div><div class="pane pane-2"><label class="step" for="jewelry3-1" aria-label="Remove one">&minus;</label><span class="qty-num">2 in bag</span><label class="step" for="jewelry3-3" aria-label="Add one">+</label></div><div class="pane pane-3"><label class="step" for="jewelry3-2" aria-label="Remove one">&minus;</label><span class="qty-num">3 in bag</span><span class="step is-off" aria-hidden="true">+</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="jewelry4">
+          <img class="product-image" src="images/jewelry4.svg" alt="Pearl Drop Earrings" loading="lazy">
+          <div class="card-body">
+            <span class="badge" style="background-color: #ffe4ea; color: #b5546e;">New Release</span>
+            <h2 class="product-title">Pearl Drop Earrings</h2>
+            <p class="product-subtitle">Large freshwater-look pearls on gold-plated hooks.</p>
+            <p class="price-tag">
+              ₱1,350
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱1,800</span>
+              <span class="save">Save 25%</span>
+            </p>
+            <div class="buy">
+              <input class="qty-radio" type="radio" name="qty-jewelry4" id="jewelry4-0" value="0" checked aria-label="0 in bag"><input class="qty-radio" type="radio" name="qty-jewelry4" id="jewelry4-1" value="1" aria-label="1 in bag"><input class="qty-radio" type="radio" name="qty-jewelry4" id="jewelry4-2" value="2" aria-label="2 in bag"><input class="qty-radio" type="radio" name="qty-jewelry4" id="jewelry4-3" value="3" aria-label="3 in bag">
+              <div class="pane pane-0"><label class="btn-primary" for="jewelry4-1" style="background-color: #c76680; color: #ffffff;">Add to Cart</label></div><div class="pane pane-1"><label class="step" for="jewelry4-0" aria-label="Remove one">&minus;</label><span class="qty-num">1 in bag</span><label class="step" for="jewelry4-2" aria-label="Add one">+</label></div><div class="pane pane-2"><label class="step" for="jewelry4-1" aria-label="Remove one">&minus;</label><span class="qty-num">2 in bag</span><label class="step" for="jewelry4-3" aria-label="Add one">+</label></div><div class="pane pane-3"><label class="step" for="jewelry4-2" aria-label="Remove one">&minus;</label><span class="qty-num">3 in bag</span><span class="step is-off" aria-hidden="true">+</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="jewelry5">
+          <img class="product-image" src="images/jewelry5.svg" alt="Charm Bracelet" loading="lazy">
+          <div class="card-body">
+            <span class="badge" style="background-color: #fff3d6; color: #8a6420;">Limited Edition</span>
+            <h2 class="product-title">Charm Bracelet</h2>
+            <p class="product-subtitle">A gold chain with heart, bow, pearl and star charms.</p>
+            <p class="price-tag">
+              ₱1,650
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱2,200</span>
+              <span class="save">Save 25%</span>
+            </p>
+            <div class="buy">
+              <input class="qty-radio" type="radio" name="qty-jewelry5" id="jewelry5-0" value="0" checked aria-label="0 in bag"><input class="qty-radio" type="radio" name="qty-jewelry5" id="jewelry5-1" value="1" aria-label="1 in bag"><input class="qty-radio" type="radio" name="qty-jewelry5" id="jewelry5-2" value="2" aria-label="2 in bag"><input class="qty-radio" type="radio" name="qty-jewelry5" id="jewelry5-3" value="3" aria-label="3 in bag">
+              <div class="pane pane-0"><label class="btn-primary" for="jewelry5-1" style="background-color: #d9658a; color: #ffffff;">Add to Cart</label></div><div class="pane pane-1"><label class="step" for="jewelry5-0" aria-label="Remove one">&minus;</label><span class="qty-num">1 in bag</span><label class="step" for="jewelry5-2" aria-label="Add one">+</label></div><div class="pane pane-2"><label class="step" for="jewelry5-1" aria-label="Remove one">&minus;</label><span class="qty-num">2 in bag</span><label class="step" for="jewelry5-3" aria-label="Add one">+</label></div><div class="pane pane-3"><label class="step" for="jewelry5-2" aria-label="Remove one">&minus;</label><span class="qty-num">3 in bag</span><span class="step is-off" aria-hidden="true">+</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="jewelry6">
+          <img class="product-image" src="images/jewelry6.svg" alt="Pearl Ribbon Choker" loading="lazy">
+          <div class="card-body">
+            <span class="badge" style="background-color: #fde2e9; color: #a63d5a;">Bestseller</span>
+            <h2 class="product-title">Pearl Ribbon Choker</h2>
+            <p class="product-subtitle">A satin ribbon strung with pearls and finished with a bow.</p>
+            <p class="price-tag">
+              ₱1,150
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱1,500</span>
+              <span class="save">Save 23%</span>
+            </p>
+            <div class="buy">
+              <input class="qty-radio" type="radio" name="qty-jewelry6" id="jewelry6-0" value="0" checked aria-label="0 in bag"><input class="qty-radio" type="radio" name="qty-jewelry6" id="jewelry6-1" value="1" aria-label="1 in bag"><input class="qty-radio" type="radio" name="qty-jewelry6" id="jewelry6-2" value="2" aria-label="2 in bag"><input class="qty-radio" type="radio" name="qty-jewelry6" id="jewelry6-3" value="3" aria-label="3 in bag">
+              <div class="pane pane-0"><label class="btn-primary" for="jewelry6-1" style="background-color: #c9a46c; color: #ffffff;">Add to Cart</label></div><div class="pane pane-1"><label class="step" for="jewelry6-0" aria-label="Remove one">&minus;</label><span class="qty-num">1 in bag</span><label class="step" for="jewelry6-2" aria-label="Add one">+</label></div><div class="pane pane-2"><label class="step" for="jewelry6-1" aria-label="Remove one">&minus;</label><span class="qty-num">2 in bag</span><label class="step" for="jewelry6-3" aria-label="Add one">+</label></div><div class="pane pane-3"><label class="step" for="jewelry6-2" aria-label="Remove one">&minus;</label><span class="qty-num">3 in bag</span><span class="step is-off" aria-hidden="true">+</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="jewelry7">
+          <img class="product-image" src="images/jewelry7.svg" alt="Pearl and Heart Ring Duo" loading="lazy">
+          <div class="card-body">
+            <span class="badge" style="background-color: #ede4f7; color: #6b4a8f;">New Release</span>
+            <h2 class="product-title">Pearl and Heart Ring Duo</h2>
+            <p class="product-subtitle">Two adjustable gold-plated rings, one set with a pearl and one with a heart.</p>
+            <p class="price-tag">
+              ₱850
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱1,150</span>
+              <span class="save">Save 26%</span>
+            </p>
+            <div class="buy">
+              <input class="qty-radio" type="radio" name="qty-jewelry7" id="jewelry7-0" value="0" checked aria-label="0 in bag"><input class="qty-radio" type="radio" name="qty-jewelry7" id="jewelry7-1" value="1" aria-label="1 in bag"><input class="qty-radio" type="radio" name="qty-jewelry7" id="jewelry7-2" value="2" aria-label="2 in bag"><input class="qty-radio" type="radio" name="qty-jewelry7" id="jewelry7-3" value="3" aria-label="3 in bag">
+              <div class="pane pane-0"><label class="btn-primary" for="jewelry7-1" style="background-color: #e58fa5; color: #ffffff;">Add to Cart</label></div><div class="pane pane-1"><label class="step" for="jewelry7-0" aria-label="Remove one">&minus;</label><span class="qty-num">1 in bag</span><label class="step" for="jewelry7-2" aria-label="Add one">+</label></div><div class="pane pane-2"><label class="step" for="jewelry7-1" aria-label="Remove one">&minus;</label><span class="qty-num">2 in bag</span><label class="step" for="jewelry7-3" aria-label="Add one">+</label></div><div class="pane pane-3"><label class="step" for="jewelry7-2" aria-label="Remove one">&minus;</label><span class="qty-num">3 in bag</span><span class="step is-off" aria-hidden="true">+</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="jewelry8">
+          <img class="product-image" src="images/jewelry8.svg" alt="Bow and Pearl Hair Clip Set" loading="lazy">
+          <div class="card-body">
+            <span class="badge" style="background-color: #fee2e2; color: #b91c1c;">Sale</span>
+            <h2 class="product-title">Bow and Pearl Hair Clip Set</h2>
+            <p class="product-subtitle">Four clips: a bow, a pearl bar, a heart and a mini pearl trio.</p>
+            <p class="price-tag">
+              ₱680
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱890</span>
+              <span class="save">Save 24%</span>
+            </p>
+            <div class="buy">
+              <input class="qty-radio" type="radio" name="qty-jewelry8" id="jewelry8-0" value="0" checked aria-label="0 in bag"><input class="qty-radio" type="radio" name="qty-jewelry8" id="jewelry8-1" value="1" aria-label="1 in bag"><input class="qty-radio" type="radio" name="qty-jewelry8" id="jewelry8-2" value="2" aria-label="2 in bag"><input class="qty-radio" type="radio" name="qty-jewelry8" id="jewelry8-3" value="3" aria-label="3 in bag">
+              <div class="pane pane-0"><label class="btn-primary" for="jewelry8-1" style="background-color: #c76680; color: #ffffff;">Add to Cart</label></div><div class="pane pane-1"><label class="step" for="jewelry8-0" aria-label="Remove one">&minus;</label><span class="qty-num">1 in bag</span><label class="step" for="jewelry8-2" aria-label="Add one">+</label></div><div class="pane pane-2"><label class="step" for="jewelry8-1" aria-label="Remove one">&minus;</label><span class="qty-num">2 in bag</span><label class="step" for="jewelry8-3" aria-label="Add one">+</label></div><div class="pane pane-3"><label class="step" for="jewelry8-2" aria-label="Remove one">&minus;</label><span class="qty-num">3 in bag</span><span class="step is-off" aria-hidden="true">+</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="jewelry9">
+          <img class="product-image" src="images/jewelry9.svg" alt="Satin Ribbon Bracelet" loading="lazy">
+          <div class="card-body">
+            <span class="badge" style="background-color: #ffe4ea; color: #b5546e;">New Release</span>
+            <h2 class="product-title">Satin Ribbon Bracelet</h2>
+            <p class="product-subtitle">A pink satin ribbon bracelet with a big bow and a pearl charm.</p>
+            <p class="price-tag">
+              ₱520
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱690</span>
+              <span class="save">Save 25%</span>
+            </p>
+            <div class="buy">
+              <input class="qty-radio" type="radio" name="qty-jewelry9" id="jewelry9-0" value="0" checked aria-label="0 in bag"><input class="qty-radio" type="radio" name="qty-jewelry9" id="jewelry9-1" value="1" aria-label="1 in bag"><input class="qty-radio" type="radio" name="qty-jewelry9" id="jewelry9-2" value="2" aria-label="2 in bag"><input class="qty-radio" type="radio" name="qty-jewelry9" id="jewelry9-3" value="3" aria-label="3 in bag">
+              <div class="pane pane-0"><label class="btn-primary" for="jewelry9-1" style="background-color: #d9658a; color: #ffffff;">Add to Cart</label></div><div class="pane pane-1"><label class="step" for="jewelry9-0" aria-label="Remove one">&minus;</label><span class="qty-num">1 in bag</span><label class="step" for="jewelry9-2" aria-label="Add one">+</label></div><div class="pane pane-2"><label class="step" for="jewelry9-1" aria-label="Remove one">&minus;</label><span class="qty-num">2 in bag</span><label class="step" for="jewelry9-3" aria-label="Add one">+</label></div><div class="pane pane-3"><label class="step" for="jewelry9-2" aria-label="Remove one">&minus;</label><span class="qty-num">3 in bag</span><span class="step is-off" aria-hidden="true">+</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="jewelry10">
+          <img class="product-image" src="images/jewelry10.svg" alt="Rosebud Pendant" loading="lazy">
+          <div class="card-body">
+            <span class="badge" style="background-color: #fff3d6; color: #8a6420;">Limited Edition</span>
+            <h2 class="product-title">Rosebud Pendant</h2>
+            <p class="product-subtitle">A pink rosebud pendant with tiny leaves on a gold chain.</p>
+            <p class="price-tag">
+              ₱1,950
+              <span style="color: #ef4444; text-decoration: line-through; font-size: 1.1rem; font-weight: 500;">₱2,600</span>
+              <span class="save">Save 25%</span>
+            </p>
+            <div class="buy">
+              <input class="qty-radio" type="radio" name="qty-jewelry10" id="jewelry10-0" value="0" checked aria-label="0 in bag"><input class="qty-radio" type="radio" name="qty-jewelry10" id="jewelry10-1" value="1" aria-label="1 in bag"><input class="qty-radio" type="radio" name="qty-jewelry10" id="jewelry10-2" value="2" aria-label="2 in bag"><input class="qty-radio" type="radio" name="qty-jewelry10" id="jewelry10-3" value="3" aria-label="3 in bag">
+              <div class="pane pane-0"><label class="btn-primary" for="jewelry10-1" style="background-color: #c9a46c; color: #ffffff;">Add to Cart</label></div><div class="pane pane-1"><label class="step" for="jewelry10-0" aria-label="Remove one">&minus;</label><span class="qty-num">1 in bag</span><label class="step" for="jewelry10-2" aria-label="Add one">+</label></div><div class="pane pane-2"><label class="step" for="jewelry10-1" aria-label="Remove one">&minus;</label><span class="qty-num">2 in bag</span><label class="step" for="jewelry10-3" aria-label="Add one">+</label></div><div class="pane pane-3"><label class="step" for="jewelry10-2" aria-label="Remove one">&minus;</label><span class="qty-num">3 in bag</span><span class="step is-off" aria-hidden="true">+</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="cross-links">Keep browsing: <a href="dresses.html">Dresses</a> &middot; <a href="dogs.html">Dog Outfits</a> &middot; <a href="makeup.html">Makeup</a></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html">by adeline</a>
+    <p>Made with ribbons, pearls and a little bit of love &#9825;</p>
+    <p class="foot-links"><a href="dresses.html">Dresses</a> <a href="dogs.html">Dog Outfits</a> <a href="makeup.html">Makeup</a> <a href="jewelry.html">Jewelry</a> <a href="about.html">About</a> <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <input class="bag-toggle" type="checkbox" id="bag-toggle" aria-label="Open shopping bag">
+  <label class="bag-scrim" for="bag-toggle"></label>
+  <aside class="bag-drawer" aria-label="Shopping bag">
+    <div class="bag-head"><h2>Your Bag</h2><label class="bag-close" for="bag-toggle">Close &#10005;</label></div>
+    <p class="bag-empty">Your bag is empty. Press Add to Cart on any piece you love.</p>
+    <ul class="bag-rows">
+        <li class="bag-row row-jewelry1-1" style="--q: 1; --line: 2450;"><img src="images/jewelry1.svg" alt=""><div><span class="r-name">Pearl Bow Necklace</span><span class="r-qty">1 &times; &#8369;2450</span></div><strong>&#8369;2450</strong></li>
+        <li class="bag-row row-jewelry1-2" style="--q: 2; --line: 4900;"><img src="images/jewelry1.svg" alt=""><div><span class="r-name">Pearl Bow Necklace</span><span class="r-qty">2 &times; &#8369;2450</span></div><strong>&#8369;4900</strong></li>
+        <li class="bag-row row-jewelry1-3" style="--q: 3; --line: 7350;"><img src="images/jewelry1.svg" alt=""><div><span class="r-name">Pearl Bow Necklace</span><span class="r-qty">3 &times; &#8369;2450</span></div><strong>&#8369;7350</strong></li>
+        <li class="bag-row row-jewelry2-1" style="--q: 1; --line: 3350;"><img src="images/jewelry2.svg" alt=""><div><span class="r-name">Heart Locket and Earring Set</span><span class="r-qty">1 &times; &#8369;3350</span></div><strong>&#8369;3350</strong></li>
+        <li class="bag-row row-jewelry2-2" style="--q: 2; --line: 6700;"><img src="images/jewelry2.svg" alt=""><div><span class="r-name">Heart Locket and Earring Set</span><span class="r-qty">2 &times; &#8369;3350</span></div><strong>&#8369;6700</strong></li>
+        <li class="bag-row row-jewelry2-3" style="--q: 3; --line: 10050;"><img src="images/jewelry2.svg" alt=""><div><span class="r-name">Heart Locket and Earring Set</span><span class="r-qty">3 &times; &#8369;3350</span></div><strong>&#8369;10050</strong></li>
+        <li class="bag-row row-jewelry3-1" style="--q: 1; --line: 750;"><img src="images/jewelry3.svg" alt=""><div><span class="r-name">Bow Stud Earrings</span><span class="r-qty">1 &times; &#8369;750</span></div><strong>&#8369;750</strong></li>
+        <li class="bag-row row-jewelry3-2" style="--q: 2; --line: 1500;"><img src="images/jewelry3.svg" alt=""><div><span class="r-name">Bow Stud Earrings</span><span class="r-qty">2 &times; &#8369;750</span></div><strong>&#8369;1500</strong></li>
+        <li class="bag-row row-jewelry3-3" style="--q: 3; --line: 2250;"><img src="images/jewelry3.svg" alt=""><div><span class="r-name">Bow Stud Earrings</span><span class="r-qty">3 &times; &#8369;750</span></div><strong>&#8369;2250</strong></li>
+        <li class="bag-row row-jewelry4-1" style="--q: 1; --line: 1350;"><img src="images/jewelry4.svg" alt=""><div><span class="r-name">Pearl Drop Earrings</span><span class="r-qty">1 &times; &#8369;1350</span></div><strong>&#8369;1350</strong></li>
+        <li class="bag-row row-jewelry4-2" style="--q: 2; --line: 2700;"><img src="images/jewelry4.svg" alt=""><div><span class="r-name">Pearl Drop Earrings</span><span class="r-qty">2 &times; &#8369;1350</span></div><strong>&#8369;2700</strong></li>
+        <li class="bag-row row-jewelry4-3" style="--q: 3; --line: 4050;"><img src="images/jewelry4.svg" alt=""><div><span class="r-name">Pearl Drop Earrings</span><span class="r-qty">3 &times; &#8369;1350</span></div><strong>&#8369;4050</strong></li>
+        <li class="bag-row row-jewelry5-1" style="--q: 1; --line: 1650;"><img src="images/jewelry5.svg" alt=""><div><span class="r-name">Charm Bracelet</span><span class="r-qty">1 &times; &#8369;1650</span></div><strong>&#8369;1650</strong></li>
+        <li class="bag-row row-jewelry5-2" style="--q: 2; --line: 3300;"><img src="images/jewelry5.svg" alt=""><div><span class="r-name">Charm Bracelet</span><span class="r-qty">2 &times; &#8369;1650</span></div><strong>&#8369;3300</strong></li>
+        <li class="bag-row row-jewelry5-3" style="--q: 3; --line: 4950;"><img src="images/jewelry5.svg" alt=""><div><span class="r-name">Charm Bracelet</span><span class="r-qty">3 &times; &#8369;1650</span></div><strong>&#8369;4950</strong></li>
+        <li class="bag-row row-jewelry6-1" style="--q: 1; --line: 1150;"><img src="images/jewelry6.svg" alt=""><div><span class="r-name">Pearl Ribbon Choker</span><span class="r-qty">1 &times; &#8369;1150</span></div><strong>&#8369;1150</strong></li>
+        <li class="bag-row row-jewelry6-2" style="--q: 2; --line: 2300;"><img src="images/jewelry6.svg" alt=""><div><span class="r-name">Pearl Ribbon Choker</span><span class="r-qty">2 &times; &#8369;1150</span></div><strong>&#8369;2300</strong></li>
+        <li class="bag-row row-jewelry6-3" style="--q: 3; --line: 3450;"><img src="images/jewelry6.svg" alt=""><div><span class="r-name">Pearl Ribbon Choker</span><span class="r-qty">3 &times; &#8369;1150</span></div><strong>&#8369;3450</strong></li>
+        <li class="bag-row row-jewelry7-1" style="--q: 1; --line: 850;"><img src="images/jewelry7.svg" alt=""><div><span class="r-name">Pearl and Heart Ring Duo</span><span class="r-qty">1 &times; &#8369;850</span></div><strong>&#8369;850</strong></li>
+        <li class="bag-row row-jewelry7-2" style="--q: 2; --line: 1700;"><img src="images/jewelry7.svg" alt=""><div><span class="r-name">Pearl and Heart Ring Duo</span><span class="r-qty">2 &times; &#8369;850</span></div><strong>&#8369;1700</strong></li>
+        <li class="bag-row row-jewelry7-3" style="--q: 3; --line: 2550;"><img src="images/jewelry7.svg" alt=""><div><span class="r-name">Pearl and Heart Ring Duo</span><span class="r-qty">3 &times; &#8369;850</span></div><strong>&#8369;2550</strong></li>
+        <li class="bag-row row-jewelry8-1" style="--q: 1; --line: 680;"><img src="images/jewelry8.svg" alt=""><div><span class="r-name">Bow and Pearl Hair Clip Set</span><span class="r-qty">1 &times; &#8369;680</span></div><strong>&#8369;680</strong></li>
+        <li class="bag-row row-jewelry8-2" style="--q: 2; --line: 1360;"><img src="images/jewelry8.svg" alt=""><div><span class="r-name">Bow and Pearl Hair Clip Set</span><span class="r-qty">2 &times; &#8369;680</span></div><strong>&#8369;1360</strong></li>
+        <li class="bag-row row-jewelry8-3" style="--q: 3; --line: 2040;"><img src="images/jewelry8.svg" alt=""><div><span class="r-name">Bow and Pearl Hair Clip Set</span><span class="r-qty">3 &times; &#8369;680</span></div><strong>&#8369;2040</strong></li>
+        <li class="bag-row row-jewelry9-1" style="--q: 1; --line: 520;"><img src="images/jewelry9.svg" alt=""><div><span class="r-name">Satin Ribbon Bracelet</span><span class="r-qty">1 &times; &#8369;520</span></div><strong>&#8369;520</strong></li>
+        <li class="bag-row row-jewelry9-2" style="--q: 2; --line: 1040;"><img src="images/jewelry9.svg" alt=""><div><span class="r-name">Satin Ribbon Bracelet</span><span class="r-qty">2 &times; &#8369;520</span></div><strong>&#8369;1040</strong></li>
+        <li class="bag-row row-jewelry9-3" style="--q: 3; --line: 1560;"><img src="images/jewelry9.svg" alt=""><div><span class="r-name">Satin Ribbon Bracelet</span><span class="r-qty">3 &times; &#8369;520</span></div><strong>&#8369;1560</strong></li>
+        <li class="bag-row row-jewelry10-1" style="--q: 1; --line: 1950;"><img src="images/jewelry10.svg" alt=""><div><span class="r-name">Rosebud Pendant</span><span class="r-qty">1 &times; &#8369;1950</span></div><strong>&#8369;1950</strong></li>
+        <li class="bag-row row-jewelry10-2" style="--q: 2; --line: 3900;"><img src="images/jewelry10.svg" alt=""><div><span class="r-name">Rosebud Pendant</span><span class="r-qty">2 &times; &#8369;1950</span></div><strong>&#8369;3900</strong></li>
+        <li class="bag-row row-jewelry10-3" style="--q: 3; --line: 5850;"><img src="images/jewelry10.svg" alt=""><div><span class="r-name">Rosebud Pendant</span><span class="r-qty">3 &times; &#8369;1950</span></div><strong>&#8369;5850</strong></li>
+    </ul>
+    <div class="bag-total"><span>Total</span><strong class="tot"></strong></div>
+    <a class="btn-primary" href="contact.html" style="background-color: #e58fa5; color: #ffffff;">Send order inquiry</a>
+    <button class="bag-reset" type="reset" form="shop">Empty bag</button>
+  </aside>
+  <label class="bag-fab" for="bag-toggle"><span>Bag</span><span class="n"></span><span class="t"></span></label>
+</body>
+</html>
